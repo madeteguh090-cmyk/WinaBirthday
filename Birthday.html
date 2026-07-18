@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Special Birthday Wina 🤍</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Segoe UI",sans-serif;
+}
+
+
+body{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+
+background:
+radial-gradient(circle at top,#234a7c,#050b16 75%);
+
+}
+
+
+/* cahaya background */
+
+body::before{
+
+content:"";
+
+position:absolute;
+
+width:400px;
+height:400px;
+
+background:#4da3ff;
+
+border-radius:50%;
+
+filter:blur(150px);
+
+opacity:.25;
+
+}
+
+
+
+/* AMPLop */
+
+.envelope{
+
+width:300px;
+height:200px;
+
+background:
+linear-gradient(145deg,#ffffff,#d7e9ff);
+
+border-radius:18px;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+position:relative;
+
+cursor:pointer;
+
+box-shadow:
+0 25px 70px rgba(0,0,0,.7);
+
+animation:up 3s infinite alternate;
+
+}
+
+
+.envelope:before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+border-left:150px solid transparent;
+border-right:150px solid transparent;
+
+border-top:110px solid #8dbdf5;
+
+}
+
+
+
+.envelope span{
+
+z-index:2;
+
+color:#12345b;
+
+font-size:22px;
+
+font-weight:700;
+
+letter-spacing:1px;
+
+}
+
+
+
+@keyframes up{
+
+from{
+transform:translateY(0);
+}
+
+to{
+transform:translateY(-15px);
+}
+
+}
+
+
+
+/* SURAT */
+
+.letter{
+
+display:none;
+
+position:relative;
+
+width:90%;
+
+max-width:520px;
+
+max-height:85vh;
+
+overflow:auto;
+
+
+background:
+linear-gradient(145deg,#ffffff,#edf5ff);
+
+
+padding:40px 35px;
+
+
+border-radius:25px;
+
+
+box-shadow:
+
+0 30px 90px rgba(0,0,0,.75);
+
+
+animation:open 1s;
+
+}
+
+
+
+@keyframes open{
+
+from{
+
+opacity:0;
+
+transform:scale(.7) rotateX(40deg);
+
+}
+
+to{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+
+
+
+.title{
+
+text-align:center;
+
+font-size:30px;
+
+color:#075bb8;
+
+margin-bottom:25px;
+
+font-weight:700;
+
+}
+
+
+
+.line{
+
+width:90px;
+
+height:4px;
+
+background:
+linear-gradient(90deg,#075bb8,#7ec8ff);
+
+margin:0 auto 30px;
+
+border-radius:20px;
+
+}
+
+
+
+.message{
+
+text-align:center;
+
+font-size:17px;
+
+line-height:2;
+
+color:#333;
+
+}
+
+
+
+.footer{
+
+margin-top:30px;
+
+text-align:center;
+
+font-size:28px;
+
+}
+
+
+
+/* HATI */
+
+.heart{
+
+position:absolute;
+
+font-size:20px;
+
+filter:drop-shadow(0 0 8px #020664);
+
+animation:fall 8s linear infinite;
+
+}
+
+
+
+@keyframes fall{
+
+0%{
+
+transform:translateY(100vh);
+
+opacity:0;
+
+}
+
+
+20%{
+
+opacity:1;
+
+}
+
+
+100%{
+
+transform:translateY(-10vh);
+
+opacity:0;
+
+}
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+
+<div class="envelope" onclick="openLetter()">
+
+<span>
+🤍 Klik Surat 🤍
+</span>
+
+</div>
+
+
+
+
+<div class="letter">
+
+
+<div class="title">
+HAPPY BIRTHDAY WINA 🤍
+</div>
+
+
+<div class="line"></div>
+
+
+
+<div class="message">
+
+Selamat ulang tahun untuk seseorang
+yang pernah menjadi bagian indah
+dalam perjalanan hidupku.
+
+<br><br>
+
+Aku bukan bermaksud menggangu kamu,
+tapi aku cuma ingin masih ada yang
+mengingat hari bahagia mu.
+
+<br><br>
+
+Terima kasih untuk semua cerita
+dan kenangan yang pernah kita miliki.
+
+<br><br>
+
+Semoga sehat selalu,
+dijauhkan dari malapetaka dan bahaya,
+dilancarkan kuliahnya,
+semoga apa yang diimpikan tercapai.
+
+<br><br>
+
+Semoga kamu selalu tersenyum 🤍
+
+</div>
+
+
+
+<div class="footer">
+🤍✨
+</div>
+
+
+</div>
+
+
+
+
+<script>
+
+
+function openLetter(){
+
+document.querySelector(".envelope").style.display="none";
+
+document.querySelector(".letter").style.display="block";
+
+}
+
+
+
+setInterval(()=>{
+
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML="🤍";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.animationDuration=
+(5+Math.random()*5)+"s";
+
+
+document.body.appendChild(h);
+
+
+setTimeout(()=>{
+
+h.remove();
+
+},8000);
+
+
+
+},700);
+
+
+
+</script>
+
+
+</body>
+</html>
